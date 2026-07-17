@@ -326,7 +326,7 @@ Autor Timur - https://t.me/Inqusitive41
 # Quick Start (Development)
 
 ```bash
-git clone <your-repo-url>
+git clone https://github.com/inquisitive41/TUI_Designer.git
 cd TUI_Designer
 npm install
 npm run dev
